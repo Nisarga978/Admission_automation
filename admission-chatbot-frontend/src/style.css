@@ -1,0 +1,165 @@
+/* Container style */
+.chatbot-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  border-radius: 15px;
+  padding: 30px 25px;
+  background: linear-gradient(145deg, #f0f4ff, #d9e4ff);
+  display: flex;
+  flex-direction: column;
+  height: 80vh;
+}
+
+/* Chat log area */
+.chat-log {
+  flex-grow: 1;
+  overflow-y: auto;
+  border: 1px solid #cbd5e1;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.05);
+}
+
+/* Bot message bubble */
+.chat-log > div div {
+  line-height: 1.4;
+  font-size: 16px;
+}
+
+/* User message bubble style */
+.chat-log > div:last-child > div {
+  box-shadow: 1px 1px 7px 1px rgba(0,0,0,0.1);
+}
+
+/* Chat bubbles */
+.chat-log > div {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.chat-log > div:nth-child(odd) {
+  justify-content: flex-start;
+}
+
+.chat-log > div:nth-child(even) {
+  justify-content: flex-end;
+}
+
+.chat-log > div:nth-child(odd) > div {
+  background-color: #ecefff;
+  color: #222;
+  padding: 12px 20px;
+  border-radius: 18px 18px 18px 3px;
+  max-width: 70%;
+  box-shadow: 0 2px 6px rgba(0,0,128,0.1);
+  transition: background-color 0.3s ease;
+}
+
+.chat-log > div:nth-child(even) > div {
+  background-color: #3466f2;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 18px 18px 3px 18px;
+  max-width: 70%;
+  box-shadow: 0 2px 6px rgba(52,102,242,0.4);
+  transition: background-color 0.3s ease;
+}
+
+/* Chat input container */
+.chat-input-container {
+  display: flex;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+}
+
+/* Input box */
+.chat-input-container input[type="text"] {
+  flex: 1;
+  padding: 15px 20px;
+  font-size: 16px;
+  border: none;
+  outline: none;
+  background: white;
+  transition: background-color 0.25s ease;
+}
+
+.chat-input-container input[type="text"]:focus {
+  background: #f7faff;
+}
+
+/* Send button */
+.chat-input-container button {
+  padding: 0 30px;
+  background-color: #3466f2;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+
+.chat-input-container button:hover,
+.chat-input-container button:focus {
+  background-color: #274ba0;
+}
+
+/* Form styles */
+form {
+  background: #f9fbff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(52, 102, 242, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="file"] {
+  padding: 12px 15px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.25s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="tel"]:focus,
+form input[type="file"]:focus {
+  border-color: #3466f2;
+  outline: none;
+}
+
+form button[type="submit"] {
+  padding: 15px;
+  background: #3466f2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button[type="submit"]:hover,
+form button[type="submit"]:focus {
+  background: #274ba0;
+}
+
+/* Final thank you message */
+.done-message {
+  font-size: 18px;
+  font-weight: 600;
+  color: #28a745;
+  text-align: center;
+}
